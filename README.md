@@ -150,3 +150,21 @@ Released under the [MIT License](LICENSE).
 <b>AndMaverick, Ars ex Machina</b> <br>
 💎 ✨ 🏛️ ✨ 💎
 </p>
+
+<!-- connected-work:start -->
+## Connected work
+
+Part of **Borders and language** in the AndMaverick body of work. Whose jurisdiction, whose script, whose data.
+
+**Read:**
+
+- [The Language They Did Not Build For](https://blog.andmaverick.com/the-language-they-did-not-build-for)
+
+**Next to this:**
+
+- [lisan](https://github.com/AndMaverick/lisan). lisan normalizes Arabic. babel.fish asks whether a translation is still true.
+
+**The problem area behind it:** working across borders. Built independently, with no employer or client material.
+
+[The whole map](https://github.com/AndMaverick/AndMaverick#how-it-connects)
+<!-- connected-work:end -->
